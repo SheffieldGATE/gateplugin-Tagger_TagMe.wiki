@@ -16,3 +16,12 @@ The PR does not have any init parameters.
 * `minRho` (Double, optional, default=0.0): the service returns a `rho`-value for all responses and this parameter can be used to only create annotations for responses where the rho value is equal or higher than the specified value
 * `outputAnnotationSet` (String, optional, no default): the name of the annotation set in which to create the annotations, if not specified the default annotation set is used
 * `outputAnnotationType` (String, required, default=Lookup): the type of the annotations to create 
+* `tagMeServiceUrl` (URL, required, default=http://tagme.di.unipi.it/tag): the URL where the service is available
+
+## Service invocation details 
+
+The following service parameters are always set in the same way:
+* `long_text`: 0
+* `include_abstracts`: false
+* `include_categories`: false
+* `include_all_spots`: false
